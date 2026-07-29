@@ -10,9 +10,9 @@ redirect_from:
 
 Wen Jin is a Postdoctoral Research Associate at the Beckman Institute for Advanced Science and Technology, University of Illinois Urbana-Champaign.
 
-Wen's research focuses on high-resolution magnetic resonance spectroscopic imaging (MRSI) of the brain. This work includes metabolic imaging, denoising, phase correction, spectral separation, atlas construction, and metabolite quantification.
+Wen’s research develops deep learning and quantitative analysis methods for magnetic resonance imaging and spectroscopy, with particular expertise in high-resolution brain magnetic resonance spectroscopic imaging (MRSI). His methodological work spans denoising, spectral fitting and separation, nuisance removal, phase correction, atlas construction, and metabolic quantification.
 
-Wen has also studied functional brain connectivity and individualized neural fingerprints, as well as transcranial ultrasound stimulation.
+Wen also investigates lifespan brain organization through normative modeling and multi-level analysis of imaging-derived biomarkers, with the goal of characterizing population-level trajectories and individual deviations across development, aging, and disease. His broader research includes functional brain connectivity, individualized neural fingerprints, and transcranial ultrasound stimulation.
 
 ## Research Interests
 
