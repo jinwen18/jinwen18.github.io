@@ -7,5 +7,4 @@ redirect_from:
   - /resume
 ---
 
-
-[[Click here]](/files/Wen_Jin_CV.pdf) for a recent CV.
+[View or download the current CV](/files/Wen_Jin_CV.pdf).

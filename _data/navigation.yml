@@ -1,9 +1,10 @@
 # main links links
 main:
-        
-  - title: "CV"
-    url: /files/Wen Jin_CV.pdf
-    
+  - title: "About"
+    url: /
+
   - title: "Publications"
     url: /publications/
-    
+
+  - title: "CV"
+    url: /cv/
